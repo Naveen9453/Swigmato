@@ -1,0 +1,29 @@
+{
+  "name": "swigmato",
+  "version": "1.0.0",
+  "description": "This is online food ordering app Clone for learning purpose",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Naveen9453/Swigmato.git"
+  },
+  "keywords": [],
+  "author": "Naveen Tiwari",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Naveen9453/Swigmato/issues"
+  },
+  "homepage": "https://github.com/Naveen9453/Swigmato#readme",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "browserslist": [
+    "last 3 versions"
+  ]
+}
