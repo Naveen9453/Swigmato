@@ -1,3 +1,54 @@
-#heading{
-    color: red;
+.header-cantainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid black;
+  box-shadow: inset;
+  border-radius: 5px;
+  padding: 0px 20px;
+}
+.logo {
+  width: 100px;
+}
+.nav-cantainer > ul {
+  display: flex;
+  list-style-type: none;
+  font-size: 24px;
+}
+.nav-cantainer > ul > li {
+  margin: 10px;
+}
+
+.search {
+  padding: 20px;
+}
+.res-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding-left: 40px;
+}
+.res-card {
+  width: 200px;
+  height: 250px;
+  border: 1px solid rgb(190, 188, 188);
+  border-radius: 8px;
+  padding: 5px;
+  background-color: aliceblue;
+}
+.res-card:hover {
+  cursor: pointer;
+  border: 1px solid black;
+}
+.res-logo {
+  border-radius: 8;
+  height: 40%;
+  width: 100%;
+}
+.filter-btn {
+  margin-left: 40px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  padding: 5px;
 }

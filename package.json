@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "This is online food ordering app Clone for learning purpose",
   "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
     "test": "jest"
   },
   "repository": {
@@ -17,9 +19,10 @@
   },
   "homepage": "https://github.com/Naveen9453/Swigmato#readme",
   "devDependencies": {
-    "parcel": "^2.16.3"
+    "parcel": "^2.16.4"
   },
   "dependencies": {
+    "@types/react-dom": "^19.2.3",
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
   },
