@@ -45,10 +45,45 @@
   height: 40%;
   width: 100%;
 }
-.filter-btn {
+.filter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-left: 40px;
+  margin-right: 40px;
   margin-top: 20px;
   margin-bottom: 20px;
+}
+.search-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+.filter-btn {
   cursor: pointer;
   padding: 5px;
+}
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 24px;
+}
+.search-input {
+  height: 30px;
+}
+
+.shimmer-card {
+  height: 250px;
+  width: 220px;
+  margin: 10px;
+  background-color: #f0f0f0;
+}
+.login-btn {
+  padding: 5px 10px;
+
+  cursor: pointer;
+  align-self: center;
+  text-align: center;
+  border-width: 0.5px;
+  border-radius: 5px;
 }
