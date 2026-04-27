@@ -19,12 +19,14 @@
   },
   "homepage": "https://github.com/Naveen9453/Swigmato#readme",
   "devDependencies": {
+    "@types/react": "^19.2.14",
     "parcel": "^2.16.4"
   },
   "dependencies": {
     "@types/react-dom": "^19.2.3",
     "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.13.2"
   },
   "browserslist": [
     "last 3 versions"
